@@ -2,10 +2,6 @@
 
 How to build a Brieno model from raw nanopore reads.
 
-If you only want to *run* a trained model — basecalling, demultiplexing, species
-identification, modification calling — you do not need any of this. See the
-[README](../README.md).
-
 Every command below has its own `--help` with the full list of flags and their
 defaults; this guide covers the workflow and the ideas behind it, not the flag table.
 
